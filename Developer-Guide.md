@@ -12,6 +12,5 @@ Before you can get started, you'll need to get a copy of the BOWiki source code.
 ##Second: [Run the Rspec tests](https://github.com/BOWiki/BOW/wiki/Run-Rspec)
 There are a number of tests (we're adding more every day!) written into BOWiki to make sure that we're keeping on top of code quality. This section explains how to run them.
 
-##Last: Contribute
+##Last: [Contribute](https://github.com/BOWiki/BOW/wiki/Contribute)
 Once you've made changes that you want to share with the community, the next step is to submit those changes back via a pull request.
-
