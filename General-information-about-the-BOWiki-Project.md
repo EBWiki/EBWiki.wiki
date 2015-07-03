@@ -1,0 +1,7 @@
+[![Build Status](https://travis-ci.org/BOWiki/BOW.svg?branch=master)](https://travis-ci.org/BOWiki/BOW)
+
+Welcome to BOWiki!
+
+To recap, our goal for BOW is to build a wiki to enable us to “crowdtrack” cases like those of Eric Garner and Freddie Gray that tend to fall from public view after a few weeks or months. We want to enable casual users to track developments in these cases effortlessly, extending public focus on these cases beyond the typical news cycle. Likewise, we want BOW to be a tool for professional organizers to easily share information about similar, if geographically disparate, cases. 
+
+As I mentioned on our call, the Cleveland case involving a shooting two years ago by Cleveland Police Officer Scott Brelo provides one example where BOWiki could have helped. In that case, after a car chase of two homeless victims, Officer Brelo stood on the hood of their parked car and emptied 15 rounds through their windshield, killing them both. Despite being indicted, Officer Brelo was found innocent in 2015 in a verdict administered by a single judge without a jury. We believe that having BOW’s researchers shining a light on these legal proceedings as they occurred might have led to a more equitable result.
