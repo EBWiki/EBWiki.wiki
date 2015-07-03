@@ -6,7 +6,7 @@ In order to work with BOWiki as a developer, it's recommended that:
 
 If that describes you, then please continue reading!
 
-##First: Get the Code
+##First: [Get the Code](https://github.com/BOWiki/BOW/wiki/Get-Code)
 Before you can get started, you'll need to get a copy of the BOWiki source code. This section explains how to do that and a little about the source code structure.
 
 ##Second: Run the Rspec tests
