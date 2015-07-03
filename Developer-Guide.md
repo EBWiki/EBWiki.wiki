@@ -9,7 +9,7 @@ If that describes you, then please continue reading!
 ##First: [Get the Code](https://github.com/BOWiki/BOW/wiki/Get-Code)
 Before you can get started, you'll need to get a copy of the BOWiki source code. This section explains how to do that and a little about the source code structure.
 
-##Second: Run the Rspec tests
+##Second: [Run the Rspec tests](https://github.com/BOWiki/BOW/wiki/Run-Rspec)
 There are a number of tests (we're adding more every day!) written into BOWiki to make sure that we're keeping on top of code quality. This section explains how to run them.
 
 ##Last: Contributing
