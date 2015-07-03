@@ -1,0 +1,17 @@
+This guide is intended for those who wish to contribute code to BOWiki.
+
+In order to work with BOWiki as a developer, it's recommended that:
+- You are familiar with Ruby on Rails, since BOWiki utilizes that framework.
+- You are familiar with testing generally and Rspec, in particular since BOWiki utilizes that testing framework.
+
+If that describes you, then please continue reading!
+
+##First: Get the Code
+Before you can get started, you'll need to get a copy of the BOWiki source code. This section explains how to do that and a little about the source code structure.
+
+##Second: Run the Rspec tests
+There are a number of tests (we're adding more every day!) written into BOWiki to make sure that we're keeping on top of code quality. This section explains how to run them.
+
+##Last: Contributing
+Once you've made changes that you want to share with the community, the next step is to submit those changes back via a pull request.
+
