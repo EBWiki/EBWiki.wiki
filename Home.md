@@ -1,1 +1,1 @@
-Welcome to the BOW wiki!
+Welcome to the BOWiki wiki!
