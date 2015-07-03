@@ -1,0 +1,3 @@
+Some parts of BOWiki have tests associated with them and we continue to build out a more robust test suite. Tests are written using Rspec and are required when making contributions to the codebase. You'll find all of our tests in the spec directory.
+
+When you have the source code on your local machine, run `rake` from the command line to run all tests. You can run a specific file or folder by running e.g. `rake SPEC=spec/controllers/articles_controller_spec.rb`.  Obviously it is also helpful to manually test any functionality you are adding in the browser as well as creating passing rspecs.
