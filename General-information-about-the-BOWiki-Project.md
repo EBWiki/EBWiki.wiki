@@ -18,7 +18,9 @@ At BlackOpsWiki, we believe the first essential step in addressing this issue is
 * Killedbypolice.net
 * Mappingpoliceviolence.org
 * TheRoot.com
+
 and others.
+
 We believe these resources, by consolidating the raw data and applying statistics to the body of cases to determine the patterns of abuse of law enforcement powers across this country, will be invaluable in the ongoing work to eradicate this behavior.
 ##BOWiki’s Mission:
 We believe BOWiki’s contribution will be additive to what these others have done. In addition to its primary focus on the impact of police abuses on people of color, BlackOpsWiki takes a slightly different approach in tracking these cases. We look at each incident as just the beginning of a potentially years-long process that will exceed our collective attention span if we allow it to. We want to follow these events as they proceed, tracking community organization responses, litigation procedures as well as looking longitudinally at what happens to the players over time. Questions like, “Was there an indictment or conviction?”, “where is the officer in question working now?” and “What related indignities have whistleblowers endured?” are some of the questions we want to follow and report on.
