@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/BOWiki/BOW.svg?branch=master)](https://travis-ci.org/BOWiki/BOW)
+* [![Build Status](https://travis-ci.org/BOWiki/BOW.svg?branch=master)](https://travis-ci.org/BOWiki/BOW)
 
 Welcome to BOWiki!
 
@@ -10,14 +10,14 @@ In the most egregious of these cases, especially where there is irrefutable, pub
 ##Others Who Inspire us:
 At BlackOpsWiki, we believe the first essential step in addressing this issue is to inventory the problem by gathering data about the number of people affected by police abuse, statistics on race, gender, class and geography. We look with admiration on the work being done in this regard by:
 
--Various ACLU Chapters
--Colorofchange.org
--The Counted Project by the Guardian
--Fatalencounters.org
--Killedbycops
--Killedbypolice.net
--Mappingpoliceviolence.org
--TheRoot.com
+* Various ACLU Chapters
+* Colorofchange.org
+* The Counted Project by the Guardian
+* Fatalencounters.org
+* Killedbycops
+* Killedbypolice.net
+* Mappingpoliceviolence.org
+* TheRoot.com
 and others.
 We believe these resources, by consolidating the raw data and applying statistics to the body of cases to determine the patterns of abuse of law enforcement powers across this country, will be invaluable in the ongoing work to eradicate this behavior.
 ##BOWiki’s Mission:
