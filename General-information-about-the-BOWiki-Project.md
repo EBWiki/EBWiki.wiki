@@ -2,6 +2,29 @@
 
 Welcome to BOWiki!
 
-To recap, our goal for BOW is to build a wiki to enable us to “crowdtrack” cases like those of Eric Garner and Freddie Gray that tend to fall from public view after a few weeks or months. We want to enable casual users to track developments in these cases effortlessly, extending public focus on these cases beyond the typical news cycle. Likewise, we want BOW to be a tool for professional organizers to easily share information about similar, if geographically disparate, cases. 
+BlackOpsWiki is singularly devoted to providing victims, their families and their communities the tools to end the abuse and indiscriminant killing by the police of African Americans and other people of color. The primary means by which BOWiki will engage in this endeavor is by building BOWiki.com, a crowdsourced information platform that allows families and community organizations to review past cases as they progress in real time and to access and share information across geographies
 
-As I mentioned on our call, the Cleveland case involving a shooting two years ago by Cleveland Police Officer Scott Brelo provides one example where BOWiki could have helped. In that case, after a car chase of two homeless victims, Officer Brelo stood on the hood of their parked car and emptied 15 rounds through their windshield, killing them both. Despite being indicted, Officer Brelo was found innocent in 2015 in a verdict administered by a single judge without a jury. We believe that having BOW’s researchers shining a light on these legal proceedings as they occurred might have led to a more equitable result.
+While we recognize the need for quality policing and the need for them to be able to defend themselves, reviewing the police killings involving Michael Brown, Trayvon Martin and the many other less publicized cases, it is clear that we have a problem in this country when it comes to the relationship between law enforcement and citizens of color.
+
+In the most egregious of these cases, especially where there is irrefutable, public documentation of police abuses in the form of video or audio recordings, we have often seen protests, violence and a spate of news stories. However, usually within a few weeks of the incident, public interest fatigues and the story fades from public discourse. That is, until the next video or recording surfaces and the process repeats itself. At BOWiki, we believe strongly after decades of observing it, this pattern will not correct itself. It will repeat until someone stops it.
+##Others Who Inspire us:
+At BlackOpsWiki, we believe the first essential step in addressing this issue is to inventory the problem by gathering data about the number of people affected by police abuse, statistics on race, gender, class and geography. We look with admiration on the work being done in this regard by:
+
+Various ACLU Chapters
+Colorofchange.org
+The Counted Project by the Guardian
+Fatalencounters.org
+Killedbycops
+Killedbypolice.net
+Mappingpoliceviolence.org
+TheRoot.com
+and others.
+We believe these resources, by consolidating the raw data and applying statistics to the body of cases to determine the patterns of abuse of law enforcement powers across this country, will be invaluable in the ongoing work to eradicate this behavior.
+##BOWiki’s Mission:
+We believe BOWiki’s contribution will be additive to what these others have done. In addition to its primary focus on the impact of police abuses on people of color, BlackOpsWiki takes a slightly different approach in tracking these cases. We look at each incident as just the beginning of a potentially years-long process that will exceed our collective attention span if we allow it to. We want to follow these events as they proceed, tracking community organization responses, litigation procedures as well as looking longitudinally at what happens to the players over time. Questions like, “Was there an indictment or conviction?”, “where is the officer in question working now?” and “What related indignities have whistleblowers endured?” are some of the questions we want to follow and report on.
+
+We look at a case like the one involving the shooting of two unarmed homeless people by Cleveland Police Officer Scott Brelo as an example where BOWiki could have helped. In that case, after a car chase of the two victims, Officer Brelo stood astride the hood of their parked car and emptied 15 rounds through their windshield riddling both of their bodies with bullets and ensuring their death. Yet despite being indicted, Officer Brelo was found innocent two years later in a directed verdict. We believe that BOWiki’s researchers shining a light on these legal proceedings as they are happening will lead to more equitable results.
+
+Likewise, by tracking the activity of community groups and families in these cases as they occur across America, we believe we can facilitate sharing of key information that will allow these groups and families to learn from each other’s experiences and improve their collective responses to these events when they occur.
+
+Perhaps most importantly and succinctly stated, our ultimate goal is to extend the lives of victims beyond the two-week attention span of the mainstream media to enable us to organize a collective response politically or otherwise.
