@@ -1,4 +1,4 @@
-"stub"
+<needs more detail>
 
 jpegoptim
 
