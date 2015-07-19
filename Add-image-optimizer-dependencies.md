@@ -1,7 +1,8 @@
-<needs more detail>
+BOWiki uses [the carrierwave gem](https://github.com/carrierwaveuploader/carrierwave) for uploading image.  We also use [the carrierwave image optimizer gem](https://github.com/jtescher/carrierwave-imageoptimizer) for optimizing images at the time of upload.
 
-jpegoptim
+The optimizer gem uses the following utilities for optimizing images:
+* jpegoptim, which can be installed from [freecode.com](http://freecode.com/projects/jpegoptim)
+* OptiPNG, which can be installed from [sourceforge.net](http://optipng.sourceforge.net/)
 
-OptiPNG
-
-brew install optipng jpegoptim
+Or install the utilities via homebrew:
+`$ brew install optipng jpegoptim`
