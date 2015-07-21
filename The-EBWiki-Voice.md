@@ -1,0 +1,1 @@
+[outline for how EBWiki should sound in social media and elsewhere]
