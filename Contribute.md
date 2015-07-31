@@ -8,4 +8,4 @@ If you want to submit code, please use a GitHub pull request. This is the fastes
 Regardless of the changes you are making, please make sure that your pull request includes appropriate rspec tests by updating or adding to the tests in the spec directory.
 
 ## Confirm Tests on the Integration Server
-BOW uses [Travis](https://travis-ci.org) for its [Continuous Integration build](https://Travis-ci.org/BOWiki/BOW) server. Pull Requests are run against the server as well. Please make sure that the tests from the CI server run green. Github will return the results of the CI run in the Pull Release UI 
+BOW uses [Travis](https://travis-ci.org) for its [Continuous Integration build](https://Travis-ci.org/BOWiki/BOW) server. Pull Requests are run against the server as well. Please make sure that the tests from the CI server run green. Github will return the results of the CI run in the Pull Request UI 
