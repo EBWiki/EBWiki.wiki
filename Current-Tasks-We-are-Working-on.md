@@ -27,7 +27,7 @@
 * Outline some data and UI options with designer/friend
 
 ###@campgurus
-* research additional threats we need to protect against
-* outline EBW recovery protocols
+* research additional threats we need to protect against (https://www.owasp.org/index.php/Ruby_on_Rails_Cheatsheet)
+* outline EBW recovery protocols (https://zeltser.com/ddos-incident-cheat-sheet/)
 * review data sructures employed by others in this space
 * add page to wiki for collaboration -- Done!
