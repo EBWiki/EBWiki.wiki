@@ -2,32 +2,35 @@
 
 ## By Subject Grouping:
 ###Protecting against DDOS and other attacks:
-* Install Rack Attack using faker gem for IP and email addresses -- @parcheesy
-* Research additional software solutions to protect from ddos and other threats -- @trystant
-* research additional threats we need to protect against -- @campgurus
-* outline EBW recovery protocols -- @campgurus
+* Research additional software solutions and outline protocols to protect from ddos and other threats -- @trystant
 
 ###Front End Improvement:
+* Explore fixes for map to show all cases on a new page/tab -- @parcheesy
 * Attempt to add fullPage plugin by Alvaro Trigo -- @parcheesy
 * explore potential fixes for mobile -- @parcheesy
-* Outline some data and UI options with designer/friend -- @trystant
 
 ###Refining Data Schema:
-* Work on outline of Data Schema with data scientist friend -- @trystant
-* Review categories applied by others in this space -- @campgurus
+* Finish adding Milestone Table and associations -- @campgurus
+* Figure out how to parse Ahoy Events and Visits data -- @campgurus
 
 ## By Contributor: 
 ###@parcheesy:
-* Install Rack Attack ( faker gem for IP and email addresses)
+* Set up Redis to go for caching
+* Explore fixes for map to show all cases on a new page/tab
 * Attempt to add fullPage plugin by Alvaro Trigo
 * explore potential fixes for mobile
 
 ###@trystant
-* Research additional software solutions to protect from ddos and other threats
-* Outline some data and UI options with designer/friend
+* Research additional software solutions and outline protocols to protect from ddos and other threats
+** https://www.owasp.org/index.php/Ruby_on_Rails_Cheatsheet
+** https://zeltser.com/ddos-incident-cheat-sheet/
 
 ###@campgurus
-* research additional threats we need to protect against (https://www.owasp.org/index.php/Ruby_on_Rails_Cheatsheet)
-* outline EBW recovery protocols (https://zeltser.com/ddos-incident-cheat-sheet/)
-* review data sructures employed by others in this space
-* add page to wiki for collaboration -- Done!
+* Finish adding Milestone Table and associations
+* Figure out how to parse Ahoy Events and Visits data
+* Reach out to BLM and NAACP
+
+##Finished Items
+* Install Rack Attack using faker gem for IP and email addresses -- @parcheesy
+* add page to wiki for collaboration -- @campgurus
+* Review categories applied by others in this space -- @campgurus
