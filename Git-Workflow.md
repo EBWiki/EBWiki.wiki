@@ -4,12 +4,12 @@ We're currently ironing out challenges with our multiple stage heroku environmen
 
 We currently:
 1. Work on feature branches
-2. Push individual branches out to [Travis](https://travis-ci.org/BOWiki/BOW) to test
-3. Merge back into master when finished and tested successfully
-4. Test & Confirm on [Travis](https://travis-ci.org/BOWiki/BOW)
-5. Deploy to Staging (since it's heroku, we `git push` but do not `git push -f`
-6. Do acceptance testing on Staging
-7. Tag Release
-8. Deploy to Production
+1. Push individual branches out to [Travis](https://travis-ci.org/BOWiki/BOW) to test
+1. Merge back into master when finished and tested successfully
+1. Test & Confirm on [Travis](https://travis-ci.org/BOWiki/BOW)
+1. Deploy to Staging (since it's heroku, we `git push` but do not `git push -f`
+1. Do acceptance testing on Staging
+1. Tag Release
+1. Deploy to Production
 
-I will be filling in each step with more detailed information
+More info on these steps is forthcoming
