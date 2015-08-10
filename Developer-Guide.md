@@ -19,4 +19,4 @@ BOWiki relies on a number of third party tools that require some setup on your l
 
 
 ##Last: [Contribute](https://github.com/BOWiki/BOW/wiki/Contribute)
-Once you've made changes that you want to share with the community, the next step is to submit those changes back via a pull request.
+Once you've made changes that you want to share with the community, the next step is to submit those changes back via a pull request. We are in the process of ironing it out, but here are our [current thoughts on workflow](https://github.com/BOWiki/BOW/wiki/Git-Workflow).
