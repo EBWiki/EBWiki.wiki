@@ -4,7 +4,7 @@ We're currently ironing out challenges with our multiple stage heroku environmen
 
 We currently:
 
-1. Work on feature branches
+1. Work on feature branches until they are satisfactory per rspec and local browser testing
 
 1. Push individual branches out to [Travis](https://travis-ci.org/BOWiki/BOW) to test
 
@@ -18,6 +18,6 @@ We currently:
 
 1. Tag Release
 
-1. Deploy to Production
+1. Deploy to Production (@trystant manages merges to the master branch and production deploys)
 
 More info on these steps is forthcoming
