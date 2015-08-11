@@ -5,7 +5,6 @@
 * Research additional software solutions and outline protocols to protect from ddos and other threats -- @trystant
 
 ###Front End Improvement:
-* Explore fixes for map to show all cases on a new page/tab -- @parcheesy
 * Attempt to add fullPage plugin by Alvaro Trigo -- @parcheesy
 * explore potential fixes for mobile -- @parcheesy
 
@@ -16,7 +15,6 @@
 ## By Contributor: 
 ###@parcheesy:
 * Set up Redis to go for caching
-* Explore fixes for map to show all cases on a new page/tab
 * Attempt to add fullPage plugin by Alvaro Trigo
 * explore potential fixes for mobile
 
