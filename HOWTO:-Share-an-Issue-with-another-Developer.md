@@ -1,6 +1,6 @@
 # HOWTO: Share an Issue with another Developer
 
-When sharing an issue with another developer, it is helpful to have certain information available, similar to filing a bug report. That info includes:
+When sharing an issue with another developer, it is essential to have certain information available, similar to filing a bug report. That info includes:
 
 1. The [issue](https://github.com/BOWiki/BOW) being worked on when running into this problem. If there is not an issue or a feature associated with this, then open one.
 2. The feature branch where the code can be found. If that isn't already available in the issue, then add the feature branch to the issue.
