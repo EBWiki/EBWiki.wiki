@@ -3,6 +3,7 @@ BOWiki is hosted at GitHub and uses Git for source control. In order to obtain t
 If you simply want to create a local copy of the source to play with, you can clone the main repository using this command:
 
 `> git clone git://github.com/BOWiki/BOW.git`
+
 If you're planning on contributing to BOWiki, then it's a good idea to fork the repository. You can find instructions for forking a repository at https://help.github.com/articles/fork-a-repo. After forking the BOWiki repository, you'll want to create a local copy of your fork.
 
 ##Directory structure
