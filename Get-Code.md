@@ -10,6 +10,6 @@ If you're planning on contributing to BOWiki, then it's a good idea to fork the 
 
 The BOWiki directory follows basic Rails 4.2 structure:
 
-app - contains models, views, mailers and controllers
-config - contains configurations and initializers for 3rd party software
-spec - contains rspec test suite
+* app - contains models, views, mailers and controllers
+* config - contains configurations and initializers for 3rd party software
+* spec - contains rspec test suite
