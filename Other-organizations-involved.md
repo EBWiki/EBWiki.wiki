@@ -1,3 +1,9 @@
-### this is just a place to keep track of other organizations involved in advocating for victims
+##### This is just a place to keep track of other organizations involved in advocating for victims
 
 * Justice or else -- http://www.justiceorelse.com/
+* BlackLivesMatter -- http://blacklivesmatter.com/
+* Thisisthemovement -- http://www.wetheprotesters.org/
+* JusticeTogether -- JusticeTogether.org
+* People's Organization for Progress -- http://njpop.org/wordpress/
+* Justice For Families -- http://www.justice4families.org/
+* 
