@@ -6,4 +6,4 @@
 * JusticeTogether -- JusticeTogether.org
 * People's Organization for Progress -- http://njpop.org/wordpress/
 * Justice For Families -- http://www.justice4families.org/
-* 
+* Justice Committee (@watchthecops) -- http://www.justicecommittee.org/
