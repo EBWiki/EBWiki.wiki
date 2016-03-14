@@ -7,3 +7,7 @@
 * People's Organization for Progress -- http://njpop.org/wordpress/
 * Justice For Families -- http://www.justice4families.org/
 * Justice Committee (@watchthecops) -- http://www.justicecommittee.org/
+* CopBlock -- http://www.copblock.org/
+* The Op Nat Eye -- http://opnateye.com/
+* Homicide Watch -- http://homicidewatch.org
+* Lethal Force Database -- http://www.lethaldb.com/
