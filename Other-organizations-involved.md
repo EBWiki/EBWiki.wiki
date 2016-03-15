@@ -11,3 +11,4 @@
 * The Op Nat Eye -- http://opnateye.com/
 * Homicide Watch -- http://homicidewatch.org
 * Lethal Force Database -- http://www.lethaldb.com/
+* WeChargeGenocide -- http://report.wechargegenocide.org/people.html
