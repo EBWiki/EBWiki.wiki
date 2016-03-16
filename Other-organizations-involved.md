@@ -12,3 +12,4 @@
 * Homicide Watch -- http://homicidewatch.org
 * Lethal Force Database -- http://www.lethaldb.com/
 * WeChargeGenocide -- http://report.wechargegenocide.org/people.html
+* Deadly Force -- http://deadlyforce.info/incidents/eddie-ray-epperson
