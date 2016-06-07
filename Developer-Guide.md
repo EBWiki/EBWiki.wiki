@@ -17,6 +17,8 @@ BOWiki relies on a number of third party tools that require some setup on your l
 * [Elasticsearch](https://github.com/BOWiki/BOW/wiki/Searchkick-Elasticsearch)
 * Amazon S3
 
-
 ##Last: [Contribute](https://github.com/BOWiki/BOW/wiki/Contribute)
 Once you've made changes that you want to share with the community, the next step is to submit those changes back via a pull request. We are in the process of ironing it out, but here are our [current thoughts on workflow](https://github.com/BOWiki/BOW/wiki/Git-Workflow).
+
+## Miscellaneous Notes
+* We aim for comprehensive code coverage. If code coverage gets below 85%, no new features will be launched until coverage has reached back above 85%
