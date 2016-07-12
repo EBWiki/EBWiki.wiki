@@ -12,7 +12,7 @@ In our specific case, to copy from the production bucket to your local environme
 `s3cmd sync s3://blackopswiki/ s3://blackopswiki-dev`
 
 Likewise to copy from production to staging use:
-`s3cmd sync s3://blackopswiki/ s3://blackopswiki-dev`
+`s3cmd sync s3://blackopswiki/ s3://blackops-staging`
 
 
 
