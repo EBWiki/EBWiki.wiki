@@ -14,5 +14,8 @@ In our specific case, to copy from the production bucket to your local environme
 Likewise to copy from production to staging use:
 `s3cmd sync s3://blackopswiki/ s3://blackops-staging`
 
+## To manually back up the s3 bucket use:
+`s3cmd sync s3://blackopswiki/ s3://blackops-backup`
+
 
 
