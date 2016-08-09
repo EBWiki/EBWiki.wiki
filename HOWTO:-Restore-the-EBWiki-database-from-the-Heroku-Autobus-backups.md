@@ -10,9 +10,9 @@ Visit the Heroku dashboard at https://dashboard.heroku.com/apps/blackopswiki and
 
 Find the file in your downloads folder. The filename will resemble this one: `DATABASE_5604c49569702d5473cc0000.dump`
 
-Copy that file into the root of the local project directory on your machine for the EBWiki project. then run
+Copy that file into the root of the local project directory on your machine for the EBWiki project. then, substituting your local information where appropriate, run:
 
 `pg_restore --verbose --clean --no-acl --no-owner -h localhost -U dariusgoore -d blackops_development DATABASE_5604c49569702d5473cc0000.dump`
                              
 ### Copy the AWS S3 bucket if necessary
-see how 
+see how here: https://github.com/BOWiki/BOW/wiki/S3CMD-command-line-tools-and-AWS-buckets
