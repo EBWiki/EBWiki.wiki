@@ -14,7 +14,7 @@ There are a number of tests (we're adding more every day!) written into BOWiki t
 
 ##Third: Set Up Your Local Environment
 BOWiki relies on a number of third party tools that require some setup on your local machine including:
-* [Elasticsearch](https://github.com/BOWiki/BOW/wiki/Searchkick-Elasticsearch)
+* [Elasticsearch](https://github.com/BOWiki/BOW/wiki/Elasticsearch)
 * Amazon S3
 
 ##Last: [Contribute](https://github.com/BOWiki/BOW/wiki/Contribute)
