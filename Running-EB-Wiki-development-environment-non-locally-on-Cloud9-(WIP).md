@@ -4,7 +4,9 @@ In order to modify the existing app to work on Cloud9, I had to make some config
 
 ## PostgreSQL
 
-First, I need to configure EB Wiki to work with the Cloud9 PostgresQL database. I installed a recent version of the PostgreSQL database with the command `sudo apt-get install postgresql-9.4`. Once the database was installed, I needed to change the default user configuration in `/etc/postgresql/9.4/main/pg_hba.conf`. The client authentication for the postgres user needed to be changed from `md5` (or whatever value is currently set) to `trust`. When that change is made, the line in the `pg_hba.conf` file should read as follows:
+First, I need to configure EB Wiki to work with the Cloud9 PostgresQL database. I installed a recent version of the PostgreSQL database with the command `sudo apt-get install postgresql-9.4`. More detailed instructions on upgrading from Postgres from 9.3 to 9.4 are available [here](https://community.c9.io/t/can-we-upgrade-to-postgres-9-4/3897/3).
+
+Once the database was installed, I needed to change the default user configuration in `/etc/postgresql/9.4/main/pg_hba.conf`. The client authentication for the postgres user needed to be changed from `md5` (or whatever value is currently set) to `trust`. When that change is made, the line in the `pg_hba.conf` file should read as follows:
 
 ``` 
 # Database administrative login by Unix domain socket
