@@ -29,10 +29,10 @@ Once the configuration is properly set up, we can create the database for EBWiki
 
 ## Elasticsearch
 
-The Elasticsearch service runs as a Heroku add-on in staging and production, and ran as a local Elasticsearch service in my Macbook Pro development environment. In order to get Elasticsearch to run on Cloud9, I had to:
+The Elasticsearch service runs as a Heroku add-on in staging and production, and ran as a local Elasticsearch service in my Macbook Pro development environment. Note; EBWiki works best with an older version of Elasticsearch (1.7.x to be specific) In order to get Elasticsearch to run on Cloud9, I had to:
 * Install Java `sudo apt-get install oracle-java8-installer`
 * Download Elasticsearch from https://www.elastic.co/downloads/elasticsearch
-* Install Elasticsearch using the command `sudo dpkg -i elasticsearch-5.1.2.deb`
+* Install Elasticsearch using the command `sudo dpkg -i elasticsearch-1.7.6.deb`
 * Configure Elasticsearch to use port 8080 by modifying the Elasticsearch config file using `sudo less /etc/elasticsearch/elasticsearch.yml`. Within that file, set the cluster.name to 'ebwiki' and the http.port to 8080
 * Start the elasticsearch service using the command `sudo service elasticsearch start`
 
