@@ -4,7 +4,7 @@ In order to modify the existing app to work on Cloud9, I had to make some config
 
 ## PostgreSQL
 
-First, I need to configure EB Wiki to work with the Cloud9 PostgresQL database. I installed a recent version of the PostgreSQL database with the command `sudo apt-get install postgresql-9.4`. More detailed instructions on upgrading from Postgres from 9.3 to 9.4 are available [here](https://community.c9.io/t/can-we-upgrade-to-postgres-9-4/3897/3).
+First, I needed to configure EBWiki to work with the Cloud9 PostgreSQL database. Cloud9 environments come with Postgres 9.3 installed and EBWiki requires Postgres version 9.4 (for JSON fields), so the first step was to upgrade the server from 9.3 to 9.4. I ran the following command to install a more recent version of PostgreSQL: `sudo apt-get install postgresql-9.4`. In case you have a 9.3 database that you want to explicitly upgrade to 9.4 including data, more detailed instructions are available [here](https://community.c9.io/t/can-we-upgrade-to-postgres-9-4/3897/3).
 
 Once the database was installed, I needed to change the default user configuration in `/etc/postgresql/9.4/main/pg_hba.conf`. The client authentication for the postgres user needed to be changed from `md5` (or whatever value is currently set) to `trust`. When that change is made, the line in the `pg_hba.conf` file should read as follows:
 
@@ -13,7 +13,7 @@ Once the database was installed, I needed to change the default user configurati
 local   all             postgres                                trust
 ```
 
-The next step is to run the database by using the command `sudo service postgresql start`. The console should return:
+Next, I ran the new database server by using the command `sudo service postgresql start`. The console returned:
 
 ```
  * Starting PostgreSQL 9.4 database server
@@ -21,11 +21,11 @@ The next step is to run the database by using the command `sudo service postgres
 ```
 
 
-Once the service is started, the postgres template needs to be updated. The steps to do so are outlined in this [guide](https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql). 
+Once the service was up and running, I had to update the [postgres template](https://www.postgresql.org/docs/9.5/static/manage-ag-templatedbs.html) database, which it uses to create a new db when the `CREATE DATABASE` command run. The steps to do so are outlined in this [guide](https://github.com/Aerogami/guides/wiki/Cloud9-workspace-setup-with-Rails-and-Postgresql). 
 
-The next step is to configure `config/database.yml` to use the database's credentials. I added the `user: postgres` line to the development section of the config file.
+Once the database template was updated, I then configured `config/database.yml` to use the database's credentials. I added the `user: postgres` line to the development section of the config file.
 
-Once the configuration is properly set up, we can create the database for EBWiki. Running `bundle exec rake db:create` should create the database.
+Once the configuration is properly set up, I created the Rails databases for EBWiki using the `bundle exec rake db:create` command.
 
 ## Elasticsearch
 
