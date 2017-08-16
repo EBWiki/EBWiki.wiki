@@ -10,7 +10,7 @@ Before beginning the installation and configuration of your environment, ensure 
 * [Ruby v2.3.0](https://www.ruby-lang.org/en/downloads/)
 * [Rails v4.2.7](http://rubyonrails.org/)
 
-## Installation and Configuration of Third-Party Solutions
+## Installation
 To work on EBWiki locally you will need to have PostgreSQL and Elasticsearch running on your local environment.  You will also need to have an Amazon Web Services (AWS) account to use S3 for storage.  Information on how to install and configure these programs and services is listed below:
 * [Sign up for a free AWS account here](https://aws.amazon.com/free/) - Note that information on how to configure your account will be detailed further below.
 * [PostGreSQL](https://www.postgresql.org/)
