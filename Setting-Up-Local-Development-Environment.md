@@ -2,7 +2,7 @@ This guide will explain the process of setting up a local development environmen
 
 # Table of Contents
 1. [Prerequisites](##Prerequisites)
-2. [[Installation and Configuration of Third-Party Solutions|##Installation and Configuration of Third-Party Solutions]]
+2. [Installation](##Installation)
 
 ## Prerequisites
 Before beginning the installation and configuration of your environment, ensure that you have a copy of git, Ruby, and Rails on your computer.  You can find installation instructions at the links below:
