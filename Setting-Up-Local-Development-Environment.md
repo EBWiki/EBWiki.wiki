@@ -1,4 +1,14 @@
-Do you have git?  If not get it
+This guide will explain the process of setting up a local development environment for EBWiki.  The guide assumes that you are using a Linux based command line prompt and either a Linux or Windows Operating System.  If you are using a different command line prompt and/or operating system, note that the order and exact nature of the installation and configuration may vary.
+
+# Table of Contents
+1. [Prerequisites](##Prerequisites)
+
+## Prerequisites
+Before beginning the installation and configuration of your environment, ensure that you have a copy of git, Ruby, and Rails on your computer.  You can find installation instructions at the links below:
+* [Git](https://git-scm.com/downloads)
+* [Ruby v2.3.0](https://www.ruby-lang.org/en/downloads/)
+* [Rails v4.2.7](http://rubyonrails.org/)
+
 First, clone a copy of the repo
 	go to the home page of the repo
 	git the repo address to clone
