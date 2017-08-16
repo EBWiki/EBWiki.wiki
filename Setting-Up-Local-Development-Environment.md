@@ -2,12 +2,22 @@ This guide will explain the process of setting up a local development environmen
 
 # Table of Contents
 1. [Prerequisites](##Prerequisites)
+2. [[Installation and Configuration of Third-Party Solutions|##Installation and Configuration of Third-Party Solutions]]
 
 ## Prerequisites
 Before beginning the installation and configuration of your environment, ensure that you have a copy of git, Ruby, and Rails on your computer.  You can find installation instructions at the links below:
 * [Git](https://git-scm.com/downloads)
 * [Ruby v2.3.0](https://www.ruby-lang.org/en/downloads/)
 * [Rails v4.2.7](http://rubyonrails.org/)
+
+## Installation and Configuration of Third-Party Solutions
+To work on EBWiki locally you will need to have PostgreSQL and Elasticsearch running on your local environment.  You will also need to have an Amazon Web Services (AWS) account to use S3 for storage.  Information on how to install and configure these programs and services is listed below:
+* [Sign up for a free AWS account here](https://aws.amazon.com/free/) - Note that information on how to configure your account will be detailed further below.
+* [PostGreSQL](https://www.postgresql.org/)
+* [Elasticsearch](https://www.elastic.co/products/elasticsearch)
+
+It is generally recommended that you have PostGreSQL and Elasticsearch start at bootup.
+
 
 First, clone a copy of the repo
 	go to the home page of the repo
@@ -18,7 +28,7 @@ go into top directory of repo
 	use command cd BOW/
 install dependencies using bundle install
 create AWS IAM user with appropriate permissions:
-	sign up for AWS/login
+	login
 	navigate to IAM
 	select create user
 	add name of user like EBWiki_user and set for programmatic access
@@ -44,6 +54,5 @@ start postgres and add authentication for databases - windows
 run rake db:create to create databases
 run rake db:migrate to migrate schema to databases
 run rake db:seed to seed database
-install elasticsearch
 start elasticsearch
 use command rails s to start ebwiki on localhost:3000
