@@ -1,0 +1,39 @@
+Do you have git?  If not get it
+First, clone a copy of the repo
+	go to the home page of the repo
+	git the repo address to clone
+	on your terminal, navigate to your desired location for the local folder
+	use command git clone https://github.com/BOWiki/BOW.git
+go into top directory of repo
+	use command cd BOW/
+install dependencies using bundle install
+create AWS IAM user with appropriate permissions:
+	sign up for AWS/login
+	navigate to IAM
+	select create user
+	add name of user like EBWiki_user and set for programmatic access
+	get full access s3 permissions
+	create user
+	add access key and secret access key as environment variables
+	reboot shell
+	update s3 initializer and sitemap.rb with corrected names
+	add updated files to gitignore (optional)
+start postgres and add authentication for production database - linux
+	use command psql -p 5432 -h localhost -U postgres to start postgres console
+	use command CREATE USER blackops WITH PASSWORD 'ebwiki'; to create user (change password to be whatever you choose)
+	use \q to exit console
+	in .bashrc, add export BLACKOPS_DATABASE_PASSWORD='ebwiki' to save password as environment variable
+start postgres and add authentication for databases - windows
+	use command psql -p 5432 -h localhost -U postgres to start postgres console
+	use command CREATE USER blackops WITH PASSWORD 'ebwiki'; to create user (change password to be whatever you choose)
+	use \q to exit console
+	in .bashrc, add export BLACKOPS_DATABASE_PASSWORD='ebwiki' to save password as environment variable
+	for each database type, add username: blackops and password: <%= ENV['BLACKOPS_DATABASE_PASSWORD'] %>
+	under development and test databases, add host: localhost and port: 5432
+	add updated file to gitignore(optional)
+run rake db:create to create databases
+run rake db:migrate to migrate schema to databases
+run rake db:seed to seed database
+install elasticsearch
+start elasticsearch
+use command rails s to start ebwiki on localhost:3000
