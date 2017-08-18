@@ -3,6 +3,7 @@ This guide will explain the process of setting up a local development environmen
 # Table of Contents
 1. [Prerequisites](##Prerequisites)
 2. [Installation](##Installation)
+3. [Configuration](##Configuration)
 
 ## Prerequisites
 Before beginning the installation and configuration of your environment, ensure that you have a copy of git, Ruby, and Rails on your computer.  You can find installation instructions at the links below:
@@ -18,15 +19,13 @@ To work on EBWiki locally you will need to have PostgreSQL and Elasticsearch run
 
 It is generally recommended that you have PostGreSQL and Elasticsearch start at bootup.
 
+## Configuration
+Using your command line, navigate to the location where you will store your local copy of the codebase.  Use the following command to clone a copy of the repo to your local environment:
+`git clone https://github.com/BOWiki/BOW.git`
 
-First, clone a copy of the repo
-	go to the home page of the repo
-	git the repo address to clone
-	on your terminal, navigate to your desired location for the local folder
-	use command git clone https://github.com/BOWiki/BOW.git
-go into top directory of repo
-	use command cd BOW/
-install dependencies using bundle install
+Once the git clone is complete, navigate into the `BOW` folder.  Then, use the following command to install dependencies:
+`bundle install`
+
 create AWS IAM user with appropriate permissions:
 	login
 	navigate to IAM
