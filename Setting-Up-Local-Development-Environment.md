@@ -21,9 +21,11 @@ It is generally recommended that you have PostGreSQL and Elasticsearch start at 
 
 ## Configuration
 Using your command line, navigate to the location where you will store your local copy of the codebase.  Use the following command to clone a copy of the repo to your local environment:
+
 `git clone https://github.com/BOWiki/BOW.git`
 
 Once the git clone is complete, navigate into the `BOW` folder.  Then, use the following command to install dependencies:
+
 `bundle install`
 
 create AWS IAM user with appropriate permissions:
