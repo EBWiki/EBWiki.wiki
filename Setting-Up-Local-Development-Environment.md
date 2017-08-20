@@ -4,6 +4,7 @@ This guide will explain the process of setting up a local development environmen
 1. [Prerequisites](##Prerequisites)
 2. [Installation](##Installation)
 3. [Configuration](##Configuration)
+4. [AWS](##AWS)
 
 ## Prerequisites
 Before beginning the installation and configuration of your environment, ensure that you have a copy of git, Ruby, and Rails on your computer.  You can find installation instructions at the links below:
@@ -28,17 +29,15 @@ Once the git clone is complete, navigate into the `BOW` folder.  Then, use the f
 
 `bundle install`
 
-create AWS IAM user with appropriate permissions:
-	login
-	navigate to IAM
-	select create user
-	add name of user like EBWiki_user and set for programmatic access
-	get full access s3 permissions
-	create user
-	add access key and secret access key as environment variables
-	reboot shell
-	update s3 initializer and sitemap.rb with corrected names
-	add updated files to gitignore (optional)
+## AWS
+Login into your Amazon Web Services (AWS) account.  Navigate to the IAM service using the services tab at the top left.  Select the option to create a user.  Set the name of the user to be EBWiki_user, or some other similar name.  Choose the option for programmatic access.  Click next. Select the policy for full access s3 permissions.  Click next.  After reviewing the details, select create user.
+
+Once the user has been created, open the tab to view the access key and secret access key.  Add these values as environment variables to your .bashrc file.  Reboot your command line prompt.  If necessary, update the following files with your specific environment variable names:
+* `/config/initializers/s3.rb`
+* `/config/sitemap.rb`
+
+If you prefer, you can add these files to `.gitignore` so that your personal changes are not tracked.
+
 start postgres and add authentication for production database - linux
 	use command psql -p 5432 -h localhost -U postgres to start postgres console
 	use command CREATE USER blackops WITH PASSWORD 'ebwiki'; to create user (change password to be whatever you choose)
@@ -55,5 +54,4 @@ start postgres and add authentication for databases - windows
 run rake db:create to create databases
 run rake db:migrate to migrate schema to databases
 run rake db:seed to seed database
-start elasticsearch
 use command rails s to start ebwiki on localhost:3000
