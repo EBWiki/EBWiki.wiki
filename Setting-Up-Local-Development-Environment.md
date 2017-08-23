@@ -5,6 +5,9 @@ This guide will explain the process of setting up a local development environmen
 2. [Installation](##Installation)
 3. [Configuration](##Configuration)
 4. [AWS](##AWS)
+5. [Postgres](##Postgres)
+   * [Linux](###Linux)
+   * [Windows](###Windows)
 
 ## Prerequisites
 Before beginning the installation and configuration of your environment, ensure that you have a copy of git, Ruby, and Rails on your computer.  You can find installation instructions at the links below:
@@ -38,19 +41,57 @@ Once the user has been created, open the tab to view the access key and secret a
 
 If you prefer, you can add these files to `.gitignore` so that your personal changes are not tracked.
 
-start postgres and add authentication for production database - linux
-	use command psql -p 5432 -h localhost -U postgres to start postgres console
-	use command CREATE USER blackops WITH PASSWORD 'ebwiki'; to create user (change password to be whatever you choose)
-	use \q to exit console
-	in .bashrc, add export BLACKOPS_DATABASE_PASSWORD='ebwiki' to save password as environment variable
-start postgres and add authentication for databases - windows
-	use command psql -p 5432 -h localhost -U postgres to start postgres console
-	use command CREATE USER blackops WITH PASSWORD 'ebwiki'; to create user (change password to be whatever you choose)
-	use \q to exit console
-	in .bashrc, add export BLACKOPS_DATABASE_PASSWORD='ebwiki' to save password as environment variable
-	for each database type, add username: blackops and password: <%= ENV['BLACKOPS_DATABASE_PASSWORD'] %>
-	under development and test databases, add host: localhost and port: 5432
-	add updated file to gitignore(optional)
+## Postgres
+Choose the appropriate instruction set based on the operating system of your local environment.
+
+### Linux
+Start the postgres console using the following command:
+
+`psql -p 5432 -h localhost -U postgres`
+
+Next, create a user `blackops` with the password `ebwiki` or whatever password you prefer, using the following command:
+
+`CREATE USER blackops WITH PASSWORD 'ebwiki';`
+
+Exit the console using the following command:
+
+ `\q`
+
+Save your password as an environment variable by adding the following line to your `.bashrc` file:
+
+`export BLACKOPS_DATABASE_PASSWORD='ebwiki'`
+
+### Windows
+Start the postgres console using the following command:
+
+`psql -p 5432 -h localhost -U postgres`
+
+Next, create a user `blackops` with the password `ebwiki` or whatever password you prefer, using the following command:
+
+`CREATE USER blackops WITH PASSWORD 'ebwiki';`
+
+Exit the console using the following command: 
+
+`\q`
+
+Save your password as an environment variable by adding the following line to your `.bashrc` file:
+
+`export BLACKOPS_DATABASE_PASSWORD='ebwiki'`
+
+Within `config/database.yml`, add the following lines in the blocks for `development`, `test`, and `production`:
+
+`username: blackops`
+
+`password:<%= ENV['BLACKOPS_DATABASE_PASSWORD'] %>`
+
+Within `config/database.yml`, add the following lines in the blocks for `development` and `test`:
+
+`host: localhost`
+
+`port:5432`
+
+If you prefer, add `config/database.yml` to `.gitignore`.
+
 run rake db:create to create databases
 run rake db:migrate to migrate schema to databases
 run rake db:seed to seed database
