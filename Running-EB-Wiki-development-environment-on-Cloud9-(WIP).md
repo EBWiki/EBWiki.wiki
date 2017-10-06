@@ -1,6 +1,18 @@
-I recently purchased a Chromebook Pixel after not being satisfied with the new Macbook Pros. One consequence of this is that the development environment changes from the local filesystem to a remote environment elsewhere. While there are lots of options for these environments, I chose [Cloud9 IDE Pro](https://c9.io), which gives you a number of private development environments for $19.00 per month.
+I recently purchased a Chromebook Pixel after not being satisfied with the new Macbook Pros. Since the ChromeOS doesn't have a local filesystem and a built in command line, setting up EBWiki to run in an online development environment became an option. While there are lots of options for these environments, I chose [Cloud9 IDE Pro](https://c9.io), which gives you a number of private development environments for $19.00 per month.
 
-In order to modify the existing app to work on Cloud9, I had to make some configuration changes to the Rails app.
+While the editor and command line aptly fulfill the requirements of a Unix environment, there are some differences worth mentioning. Here's an outline of the installation process to get EBWiki running from the [EBWiki](https://github.com/BOWiki/BOW) respository.
+
+## Create a [Cloud9](https://c9.io/signup) account.
+
+![Cloud9 Create Account Page](https://i.imgur.com/4mR0FxN.png)
+
+Follow the instructions to create an account. After the account is created, log in to the dashboard:
+
+![Cloud9 Dashboard](https://i.imgur.com/LjyNhP6.png?1)
+
+Click on the "Create a New Workspace" square.
+
+[Cloud9](https://i.imgur.com/BUYEbfH.png)
 
 ## PostgreSQL
 
@@ -37,7 +49,7 @@ The Elasticsearch service runs as a Heroku add-on in staging and production, and
 * Start the elasticsearch service using the command `sudo service elasticsearch start`
 
 ## Environment configuration
-Rails environmental variables need to be set. The best durable way to do that is to create an `.env` file in the `workspace` directory and fill in the following values from the environment variables section of "Settings" in the "blackops-staging" heroku app. Copy the env values listed below into this file
+Rails environmental variables need to be set. The best durable way to do that is to create an `.env` file in the `workspace` directory and fill in the following values from the environment variables section of "Settings" in the "ebwiki-staging" heroku app. Copy the env values listed below into this file
 ```
 AWS_ACCESS_KEY_ID=<INSERTED VALUE>
 AWS_SECRET_KEY_ID=<INSERTED VALUE>
@@ -46,3 +58,10 @@ MAILCHIMP_LINK=<INSERTED VALUE>
 MAILCHIMP_LIST_ID=<INSERTED VALUE>
 ```
 
+## Redis
+
+## Rails 
+
+## Travis
+
+## Testing
