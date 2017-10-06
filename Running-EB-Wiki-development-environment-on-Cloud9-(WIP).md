@@ -10,9 +10,10 @@ Follow the instructions to create an account. After the account is created, log 
 
 ![Cloud9 Dashboard](https://i.imgur.com/LjyNhP6.png?1)
 
-Click on the "Create a New Workspace" square.
+Click on the "Create a New Workspace" square to bring up the Create Workspace screen
 
-[Cloud9](https://i.imgur.com/BUYEbfH.png)
+![Create a Workspace](https://i.imgur.com/uiTjOZ4.png?1)
+
 
 ## PostgreSQL
 
