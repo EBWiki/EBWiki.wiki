@@ -82,10 +82,10 @@ Save your password as an environment variable by adding the following line to yo
 
 Within `config/database.yml`, uncomment the following lines in the blocks for `development`, `test`, and `production`:
 
-`username: blackops`
-`password:<%= ENV['BLACKOPS_DATABASE_PASSWORD'] %>`
-`host: localhost`
-`port:5432`
+`username: blackops
+password:<%= ENV['BLACKOPS_DATABASE_PASSWORD'] %>
+host: localhost
+port:5432`
 
 ## Database 
 Let's complete our local database setup.  First, create the development and test databases using the following command:
