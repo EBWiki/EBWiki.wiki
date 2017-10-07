@@ -80,21 +80,14 @@ Save your password as an environment variable by adding the following line to yo
 
 `export BLACKOPS_DATABASE_PASSWORD='ebwiki'`
 
-Within `config/database.yml`, add the following lines in the blocks for `development`, `test`, and `production`:
+Within `config/database.yml`, uncomment the following lines in the blocks for `development`, `test`, and `production`:
 
 `username: blackops`
-
 `password:<%= ENV['BLACKOPS_DATABASE_PASSWORD'] %>`
-
-Within `config/database.yml`, add the following lines in the blocks for `development` and `test`:
-
 `host: localhost`
-
 `port:5432`
 
-If you prefer, add `config/database.yml` to `.gitignore`.
-
-##Database 
+## Database 
 Let's complete our local database setup.  First, create the development and test databases using the following command:
 
 `run rake db:create`
@@ -107,9 +100,9 @@ Finally, seed the database using:
 
 `run rake db:seed to seed database`
 
-##Finish
+## Finish
 Now, everything should be completely set up!  Run the app locally on your computer using the following command:
 
 `rails s`
 
-You should be to view and interact with the site on http://localhost:3000.  Now you're ready to get start with contributing!
+You should be to view and interact with the site on http://localhost:3000.  Now you're ready to get start contributing!
