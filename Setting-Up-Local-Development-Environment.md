@@ -8,6 +8,8 @@ This guide will explain the process of setting up a local development environmen
 5. [Postgres](##Postgres)
    * [Linux](###Linux)
    * [Windows](###Windows)
+6. [Database](##Database)
+7. [Finish](##Finish)
 
 ## Prerequisites
 Before beginning the installation and configuration of your environment, ensure that you have a copy of git, Ruby, and Rails on your computer.  You can find installation instructions at the links below:
@@ -92,7 +94,22 @@ Within `config/database.yml`, add the following lines in the blocks for `develop
 
 If you prefer, add `config/database.yml` to `.gitignore`.
 
-run rake db:create to create databases
-run rake db:migrate to migrate schema to databases
-run rake db:seed to seed database
-use command rails s to start ebwiki on localhost:3000
+##Database 
+Let's complete our local database setup.  First, create the development and test databases using the following command:
+
+`run rake db:create`
+
+Then, apply the schema and migrations to the databases using the following command:
+
+`run rake db:migrate to migrate schema to databases`
+
+Finally, seed the database using:
+
+`run rake db:seed to seed database`
+
+##Finish
+Now, everything should be completely set up!  Run the app locally on your computer using the following command:
+
+`rails s`
+
+You should be to view and interact with the site on http://localhost:3000.  Now you're ready to get start with contributing!
