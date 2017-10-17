@@ -93,15 +93,15 @@ Within `config/database.yml`, uncomment the following lines in the blocks for `d
 ## Database 
 Let's complete our local database setup.  First, create the development and test databases using the following command:
 
-`run rake db:create`
+`rake db:create`
 
 Then, apply the schema and migrations to the databases using the following command:
 
-`run rake db:migrate to migrate schema to databases`
+`rake db:migrate`
 
 Finally, seed the database using:
 
-`run rake db:seed to seed database`
+`rake db:seed`
 
 ## Finish
 Now, everything should be completely set up!  Run the app locally on your computer using the following command:
