@@ -4,7 +4,7 @@
 
 ### Download the latest snapshot
 
-Visit the Heroku dashboard at https://dashboard.heroku.com/apps/blackopswiki and click on the Autobus add-on icon. This will bring you to a list of snapshots. On the right side of each line will be three icons. On the top line of the snapshot list, click the middle icon to download the snapshot.
+Visit the Heroku dashboard at https://dashboard.heroku.com/apps/ebwiki and click on the Autobus add-on icon. This will bring you to a list of snapshots. On the right side of each line will be three icons. On the top line of the snapshot list, click the middle icon to download the snapshot.
 
 ### Dump the db into the development database
 
@@ -13,7 +13,7 @@ Find the file in your downloads folder. The filename will resemble this one: `DA
 Copy that file into the root of the local project directory on your machine for the EBWiki project. then, substituting your local information where appropriate, run:
 
 
-`pg_restore --verbose --clean --no-acl --no-owner -h localhost -U dariusgoore -d blackops_development DATABASE_5604c49569702d5473cc0000.dump`
+`pg_restore --verbose --clean --no-acl --no-owner -h localhost -U username -d blackops_development DATABASE_5604c49569702d5473cc0000.dump`
 
 ### Push restored database to production
 
