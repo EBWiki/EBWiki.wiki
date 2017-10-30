@@ -1,4 +1,4 @@
-In order for an issue on the BOW [issue](https://github.com/BOWiki/BOW/issues) tracking system, the following conditions must be met:
+In order for an issue on the EBWiki [issue](https://github.com/BOWiki/BOW/issues) tracking system, the following conditions must be met:
 
 1. The latest code in the feature branch must build green on [TravisCI](https://travis-ci.org/BOWiki/BOW).
 1. The latest merged code in master must build green on [TravisCI](https://travis-ci.org/BOWiki/BOW).
