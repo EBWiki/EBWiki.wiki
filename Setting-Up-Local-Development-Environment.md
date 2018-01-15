@@ -21,7 +21,10 @@ Before beginning the installation and configuration of your environment, ensure 
 To work on EBWiki locally you will need to have PostgreSQL and Elasticsearch running on your local environment.  You will also need to have an Amazon Web Services (AWS) account to use S3 for storage.  Information on how to install and configure these programs and services is listed below:
 * [Sign up for a free AWS account here](https://aws.amazon.com/free/) - Note that information on how to configure your account will be detailed further below.
 * [PostGreSQL](https://www.postgresql.org/)
-* [Elasticsearch](https://www.elastic.co/products/elasticsearch)
+* [Elasticsearch](https://www.elastic.co/products/elasticsearch) - Keep in mind that Elasticsearch requires Java to run properly.  The latest Java Development Kit can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+* [NodeJS](https://nodejs.org/en/) - Note: if you are using Windows Subsystem for Linux, you will need to follow the instructions to install Node within Ubuntu, not the standalone Windows version.
+* [Redis](https://redis.io/)
+
 
 It is generally recommended that you have PostGreSQL and Elasticsearch start at bootup.
 
