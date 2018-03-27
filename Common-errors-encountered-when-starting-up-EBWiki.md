@@ -1,0 +1,3 @@
+* [ArgumentError: Missing required arguments: aws_access_key_id, aws_secret_access_key](https://github.com/EBWiki/EBWiki/issues/891) - TL;DR - a development S3 bucket needs to be set up.
+* [NoMethodError: undefined method `maxmind' for #<Geocoder::ConfigurationHash](https://github.com/EBWiki/EBWiki/issues/404) - TL;DR - a case on the local system does no have geocoded information
+* (https://github.com/EBWiki/EBWiki/issues/947)[https://github.com/EBWiki/EBWiki/issues/947] - TL;DR - a case does not have a state attached to it.
