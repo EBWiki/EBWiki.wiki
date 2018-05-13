@@ -39,4 +39,37 @@ Follow the installation instructions for installing & setting up PostgreSQL in y
 1. `sudo service postgresql-9.6 start`
 
 ### Redis
+Redis can be installed easily with the following command:
+`sudo yum install redis`
+
 ### Elasticsearch
+1. `sudo rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch`
+1. `sudo emacs /etc/yum.repos.d/elasticsearch.repo`
+1. Put the following information in the file:
+```
+[elasticsearch-6.x]
+name=Elasticsearch repository for 6.x packages
+baseurl=https://artifacts.elastic.co/packages/6.x/yum
+gpgcheck=1
+gpgkey=https://artifacts.elastic.co/GPG-KEY-elasticsearch
+enabled=1
+autorefresh=1
+type=rpm-md
+```
+4. `sudo yum install elasticsearch`
+5. `sudo yum install java-1.8.0-openjdk-devel`
+6. `sudo /usr/sbin/alternatives --config java`
+7. Select "1.8.0"
+8. `sudo /usr/sbin/alternatives --config javac`
+9. Select "1.8.0"
+10. `sudo emacs /etc/elasticsearch/jvm.options` 
+11. Set heap space
+```
+# Xms represents the initial size of total heap space
+# Xmx represents the maximum size of total heap space
+
+-Xms256m
+-Xmx256m
+``` 
+12. `sudo service elasticsearch start`
+
