@@ -31,6 +31,7 @@ Follow the installation instructions for installing & setting up PostgreSQL in y
 1. `sudo vim /etc/yum.repos.d/pgdg-96-ami201503.repo`
 1. At the bottom of the `"[amzn-main]"` section, after `enabled=1`, add `exclude=postgresql*` and exit `vim` 
 1. `sudo vim /etc/yum.repos.d/amzn-updates.repo`
+1. At the bottom of the `"[amzn-updates]"` section, after `enabled=1`, add `exclude=postgresql*` and exit `vim`
 1. `sudo yum install postgresql postgresql-contrib postgresql-devel postgresql-server postgresql-docs`
 1. `sudo service postgresql-9.6 initdb`
 1. `sudo sed -i.bak -e 's/ident$/md5/' -e 's/peer$/md5/' /var/lib/pgsql/9.6/data/pg_hba.conf`
