@@ -1,0 +1,41 @@
+The first step is to get [AWS Cloud9](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-express.html) running with an Amazon account. Once I logged in, I created a new environment using the Cloud9 interface. I selected the t.nano EC2 option as EBWiki can run in under 512MB. When the environment is created, the Cloud9 page is available, with a console in the lower right, navigation on the upper left and editor windows on the upper right.
+
+![AWS Cloud9 Environment](https://i.imgur.com/tKuc69A.png)
+
+## Create authentication credentials for Github
+The new instance needs credentials to be able to retrieve the repository from Github. In order to create an SSH key to attach to the developer's Github account, do the following:
+1. Create an SSH Key using the `ssh-keygen -t rsa -b 4096` command. Follow the prompts to create a public/private key pair.
+2. Copy the public key to the clipboard. The public key is located in `~/.ssh/id_rsa.pub`. Typing `less ~/.ssh/id_rsa.pub` shows the public key. Copy all the text from "ssh" to the "ec2-X-X-X-X" string.
+![Public Key](https://i.imgur.com/0HQWOJ4.png)
+3. Login to Github.
+4. Click on your profile image in the upper right, then select "Settings".
+5. Click on "SSH & GPG Keys" on the left navigation.
+6. Click on the green "New SSH Key" button.
+7. On the following page, enter an alias for the key in the input and paste the key into the textarea.
+8. Save the key.
+9. Go back to the AWS Cloud9 Browser window and clone the EBWiki repo with `git clone git@github.com:EBWiki/EBWiki.git`
+
+Now the repository is on the instance. The next step is to install software needed for EBWiki to run.
+
+## Install system requirements
+### Ruby
+
+As of this writing, Ruby 2.4.1 is installed with RVM. As this is the version that works with EBWiki, there's no more to do.
+
+### Postgres
+
+Follow the installation instructions for installing & setting up PostgreSQL in your environment. These [instructions](http://imperialwicket.com/aws-install-postgresql-90-on-amazon-linux/) are generally helpful, the specific sequenced used is outlined below:
+1. `sudo yum update` 
+1. `wget https://download.postgresql.org/pub/repos/yum/9.6/redhat/rhel-6-x86_64/pgdg-ami201503-96-9.6-2.noarch.rpm`
+1. `sudo rpm -ivh pgdg-ami201503-96-9.6-2.noarch.rpm`
+1. `sudo vim /etc/yum.repos.d/pgdg-96-ami201503.repo`
+1. At the bottom of the `"[amzn-main]"` section, after `enabled=1`, add `exclude=postgresql*` and exit `vim` 
+1. `sudo vim /etc/yum.repos.d/amzn-updates.repo`
+1. `sudo yum install postgresql postgresql-contrib postgresql-devel postgresql-server postgresql-docs`
+1. `sudo service postgresql-9.6 initdb`
+1. `sudo sed -i.bak -e 's/ident$/md5/' -e 's/peer$/md5/' /var/lib/pgsql/9.6/data/pg_hba.conf`
+1. `sudo /sbin/chkconfig --levels 235 postgresql-9.6 on`
+1. `sudo service postgresql-9.6 start`
+
+### Redis
+### Elasticsearch
