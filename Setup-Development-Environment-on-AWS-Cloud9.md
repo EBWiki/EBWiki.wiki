@@ -2,7 +2,7 @@ The first step is to get [AWS Cloud9](https://docs.aws.amazon.com/cloud9/latest/
 
 ![AWS Cloud9 Environment](https://i.imgur.com/tKuc69A.png)
 
-## Create authentication credentials for Github
+## Create authentication credentials for Github access
 The new instance needs credentials to be able to retrieve the repository from Github. In order to create an SSH key to attach to the developer's Github account, do the following:
 1. Create an SSH Key using the `ssh-keygen -t rsa -b 4096` command. Follow the prompts to create a public/private key pair.
 2. Copy the public key to the clipboard. The public key is located in `~/.ssh/id_rsa.pub`. Typing `less ~/.ssh/id_rsa.pub` shows the public key. Copy all the text from "ssh" to the "ec2-X-X-X-X" string.
@@ -24,7 +24,7 @@ As of this writing, Ruby 2.4.1 is installed with RVM. As this is the version tha
 
 ### Postgres
 
-Follow the installation instructions for installing & setting up PostgreSQL in your environment. These [instructions](http://imperialwicket.com/aws-install-postgresql-90-on-amazon-linux/) are generally helpful, the specific sequenced used is outlined below:
+Follow the installation instructions for installing & setting up PostgreSQL. This [article](http://imperialwicket.com/aws-install-postgresql-90-on-amazon-linux/) as well as a couple of sources contributed to the sequence of commands outlined below:
 1. `sudo yum update` 
 1. `wget https://download.postgresql.org/pub/repos/yum/9.6/redhat/rhel-6-x86_64/pgdg-ami201503-96-9.6-2.noarch.rpm`
 1. `sudo rpm -ivh pgdg-ami201503-96-9.6-2.noarch.rpm`
@@ -38,7 +38,6 @@ Follow the installation instructions for installing & setting up PostgreSQL in y
 1. `sudo /sbin/chkconfig --levels 235 postgresql-9.6 on`
 1. `sudo service postgresql-9.6 start`
 1. `sudo -u postgres createuser ec2-user`
-
 
 ### Redis
 Redis can be installed easily with the following command:
@@ -75,7 +74,7 @@ type=rpm-md
 ``` 
 12. `sudo service elasticsearch start`
 
-### Install & Configure Rails
+### Install & Configure Rails & Postgres to bring configuration together
 
 1. `sudo su - postgres`
 1. `psql`
