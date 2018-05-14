@@ -1,4 +1,4 @@
-The first step is to get [AWS Cloud9](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-express.html) running with an Amazon account. Once I logged in, I created a new environment using the Cloud9 interface. I selected the t.nano EC2 option as EBWiki can run in under 512MB. When the environment is created, the Cloud9 page is available, with a console in the lower right, navigation on the upper left and editor windows on the upper right.
+The first step is to get [AWS Cloud9](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-express.html) running with an Amazon account. Once I logged in, I created a new environment using the Cloud9 interface. I selected the t2.micro EC2 option as EBWiki can run in under 1GB. When the environment is created, the Cloud9 page is available, with a console in the lower right, navigation on the upper left and editor windows on the upper right.
 
 ![AWS Cloud9 Environment](https://i.imgur.com/tKuc69A.png)
 
