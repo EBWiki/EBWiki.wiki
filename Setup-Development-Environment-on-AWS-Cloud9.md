@@ -37,6 +37,8 @@ Follow the installation instructions for installing & setting up PostgreSQL in y
 1. `sudo sed -i.bak -e 's/ident$/md5/' -e 's/peer$/md5/' /var/lib/pgsql/9.6/data/pg_hba.conf`
 1. `sudo /sbin/chkconfig --levels 235 postgresql-9.6 on`
 1. `sudo service postgresql-9.6 start`
+1. `sudo -u postgres createuser ec2-user`
+
 
 ### Redis
 Redis can be installed easily with the following command:
@@ -73,3 +75,23 @@ type=rpm-md
 ``` 
 12. `sudo service elasticsearch start`
 
+### Install & Configure Rails
+
+1. `sudo su - postgres`
+1. `psql`
+1. `ALTER USER "ec2-user" WITH SUPERUSER;`
+1. `\q`
+1. `exit`
+1. create `.env` and fill in data for the following:
+```
+AWS_ACCESS_KEY_ID=<AWS Credentials>
+AWS_SECRET_KEY_ID=<AWS Credentials>
+MAILCHIMP_API_KEY=<Mailchimp Credentials>
+MAILCHIMP_LINK=<Mailchimp Credentials>
+MAILCHIMP_LIST_ID=<Mailchimp Credentials>
+SEARCHBOX_URL=<Elasticsearch URL>
+CODECLIMATE_REPO_TOKEN=<Codeclimate API>
+AUTOBUS_SNAPSHOT_URL=<Autobus URL>
+```
+1. `bundle exec rake db:setup`
+1. `bundle exec rails server -b 0.0.0.0 -p 8080`
