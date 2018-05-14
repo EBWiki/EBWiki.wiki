@@ -13,7 +13,8 @@ The new instance needs credentials to be able to retrieve the repository from Gi
 6. Click on the green "New SSH Key" button.
 7. On the following page, enter an alias for the key in the input and paste the key into the textarea.
 8. Save the key.
-9. Go back to the AWS Cloud9 Browser window and clone the EBWiki repo with `git clone git@github.com:EBWiki/EBWiki.git`
+9. Go back to the AWS Cloud9 Browser window and clone the EBWiki repo with `git clone git@github.com:EBWiki/EBWiki.git`. The results should look like the following:
+![git clone](https://i.imgur.com/fyCTkvX.png)
 
 Now the repository is on the instance. The next step is to install software needed for EBWiki to run.
 
