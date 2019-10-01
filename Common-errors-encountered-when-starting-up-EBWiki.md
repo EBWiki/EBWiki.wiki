@@ -1,3 +1,12 @@
-* [ArgumentError: Missing required arguments: aws_access_key_id, aws_secret_access_key](https://github.com/EBWiki/EBWiki/issues/891) - TL;DR - a development S3 bucket needs to be set up.
-* [NoMethodError: undefined method `maxmind' for #<Geocoder::ConfigurationHash](https://github.com/EBWiki/EBWiki/issues/404) - TL;DR - a case on the local system does no have geocoded information
-* [https://github.com/EBWiki/EBWiki/issues/947](https://github.com/EBWiki/EBWiki/issues/947) - TL;DR - a case does not have a state attached to it.
+### [ArgumentError: Missing required arguments: aws_access_key_id, aws_secret_access_key](https://github.com/EBWiki/EBWiki/issues/891) -
+This occurs when an [S3](https://aws.amazon.com/s3/) bucket for development needs to be set up for your local instance of EBWiki to access. EBWiki uses S3 in order to upload pictures associated with cases. The simplest way to do this is to do the following:
+* Sign up for an [AWS account](https://aws.amazon.com) if you don't have one. 
+* Create an s3 bucket. Here is [a tutorial](https://geekylane.com/how-to-create-an-s3-bucket-on-aws/) on doing so. Note; you do not have to make your bucket public for this project.
+* Create an AWS access key ([tutorial](https://kerneltalks.com/cloud-services/create-access-keys-in-aws/)) here.
+* Include the following keys in a `.env` file in your project root directory.
+ AWS_ACCESS_KEY_ID=<credentials from Amazon AWS Account>
+ AWS_SECRET_KEY_ID=<credentials from Amazon AWS Account>
+ S3_BUCKET=<bucket created from Developers' AWS Account>
+
+### Travis build could not complete in PR
+This is occurring because Travis does not allow people not in the EBWiki organization. Send a request to the someone in the EBWiki organization to be added to the organization
