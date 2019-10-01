@@ -4,9 +4,8 @@ This occurs when an [S3](https://aws.amazon.com/s3/) bucket for development need
 * Create an s3 bucket. Here is [a tutorial](https://geekylane.com/how-to-create-an-s3-bucket-on-aws/) on doing so. Note; you do not have to make your bucket public for this project.
 * Create an AWS access key ([tutorial](https://kerneltalks.com/cloud-services/create-access-keys-in-aws/)) here.
 * Include the following keys in a `.env` file in your project root directory.
- AWS_ACCESS_KEY_ID=<credentials from Amazon AWS Account>
+`AWS_ACCESS_KEY_ID=<credentials from Amazon AWS Account>
  AWS_SECRET_KEY_ID=<credentials from Amazon AWS Account>
- S3_BUCKET=<bucket created from Developers' AWS Account>
-
+ S3_BUCKET=<bucket created from Developers' AWS Account>`
 ### Travis build could not complete in PR
 This is occurring because Travis does not allow people not in the EBWiki organization. Send a request to the someone in the EBWiki organization to be added to the organization
