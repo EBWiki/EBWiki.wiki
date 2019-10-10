@@ -1,4 +1,4 @@
-The first step is to get [AWS Cloud9](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-express.html) running with an Amazon account. Once I logged in, I created a new environment using the Cloud9 interface. I selected the t2.micro EC2 option as EBWiki can run in under 1GB. When the environment is created, the Cloud9 page is available, with a console in the lower right, navigation on the upper left and editor windows on the upper right.
+The first step is to get [AWS Cloud9](https://docs.aws.amazon.com/cloud9/latest/user-guide/setup-express.html) running with an Amazon account. Once I logged in, I created a new environment using the Cloud9 interface. I connected the Cloud9 environment through SSH to an external host. In this particular case the host runs on [Digital Ocean](https://www.digitalocean.com/). I chose a droplet with 8GB of RAM since this will run more than just EBWiki, but a droplet or image with 1GB should suffice. When the environment is created, the Cloud9 page is available, with a console in the lower right, navigation on the upper left and editor windows on the upper right.
 
 ![AWS Cloud9 Environment](https://i.imgur.com/tKuc69A.png)
 
@@ -21,24 +21,13 @@ Now the repository is on the instance. The next step is to install software need
 ## Install system requirements
 ### Ruby
 
-As of this writing, Ruby 2.4.1 is installed with RVM. As this is the version that works with EBWiki, there's no more to do.
+EBWiki runs on Ruby 2.5.5. In order to install Ruby 2.5.5, I would do the following:
+1. Install [rvm](https://rvm.io/).
+1. Install the current version of ruby listed in [.ruby-version](https://raw.githubusercontent.com/EBWiki/EBWiki/master/.ruby-version)
 
 ### Postgres
 
-Follow the installation instructions for installing & setting up PostgreSQL. This [article](http://imperialwicket.com/aws-install-postgresql-90-on-amazon-linux/) as well as a couple of sources contributed to the sequence of commands outlined below:
-1. `sudo yum update` 
-1. `wget https://download.postgresql.org/pub/repos/yum/9.6/redhat/rhel-6-x86_64/pgdg-ami201503-96-9.6-2.noarch.rpm`
-1. `sudo rpm -ivh pgdg-ami201503-96-9.6-2.noarch.rpm`
-1. `sudo vim /etc/yum.repos.d/pgdg-96-ami201503.repo`
-1. At the bottom of the `"[amzn-main]"` section, after `enabled=1`, add `exclude=postgresql*` and exit `vim` 
-1. `sudo vim /etc/yum.repos.d/amzn-updates.repo`
-1. At the bottom of the `"[amzn-updates]"` section, after `enabled=1`, add `exclude=postgresql*` and exit `vim`
-1. `sudo yum install postgresql postgresql-contrib postgresql-devel postgresql-server postgresql-docs`
-1. `sudo service postgresql-9.6 initdb`
-1. `sudo sed -i.bak -e 's/ident$/md5/' -e 's/peer$/md5/' /var/lib/pgsql/9.6/data/pg_hba.conf`
-1. `sudo /sbin/chkconfig --levels 235 postgresql-9.6 on`
-1. `sudo service postgresql-9.6 start`
-1. `sudo -u postgres createuser ec2-user`
+Follow the installation instructions for installing & setting up PostgreSQL. This [article](https://tecadmin.net/install-postgresql-server-on-ubuntu/) has a detailed rundown of the process involved.
 
 ### Redis
 Redis can be installed easily with the following command:
@@ -79,7 +68,7 @@ type=rpm-md
 
 1. `sudo su - postgres`
 1. `psql`
-1. `ALTER USER "ec2-user" WITH SUPERUSER;`
+1. `ALTER USER "<username>" WITH SUPERUSER;`
 1. `\q`
 1. `exit`
 1. create `.env` and fill in data for the following:
@@ -93,5 +82,5 @@ SEARCHBOX_URL=<Elasticsearch URL>
 CODECLIMATE_REPO_TOKEN=<Codeclimate API>
 AUTOBUS_SNAPSHOT_URL=<Autobus URL>
 ```
-1. `bundle exec rake db:setup`
+1. `bundle exec rails db:setup`
 1. `bundle exec rails server -b 0.0.0.0 -p 8080`
