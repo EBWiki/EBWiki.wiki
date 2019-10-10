@@ -11,10 +11,10 @@ S3_BUCKET=<bucket created from Developers' AWS Account>
 ```
 
 ### [ArgumentError: Missing required arguments: aws_access_key_id, aws_secret_access_key on Travis PR build requests](https://travis-ci.org/EBWiki/EBWiki/builds/595924276)
-This is occurring because Travis does not allow people who are not in the EBWiki organization. Send a request to the someone in the EBWiki organization to be added to the organization or as a collaborator to the EBWiki/EBWiki repository.
+This is occurring because Travis does not allow people who fork the repository to use the environment variables from the main repo. We're working on a solution involving setting the AWS_ACCESS_KEY_ID, AWS_SECRET_KEY_ID and EBWIKI_SITEMAP_URL environment variables on the Travis fork to get a successful build. Once this is confirmed to work, this page will be updated to reflect that.
 
 ### [NameError: [safely] uninitialized constant Ahoy::Store::Visit](https://github.com/EBWiki/EBWiki/issues/3335) 
-This is a known error occurs sporadically when accessing a specific case page in development. It doesn't affect the overall page display and can be ignored. 
+This is a known error occurs sporadically when accessing a specific case page or cases index in development. It doesn't affect the overall page display and can be ignored. 
 
 
 ### [Faraday::ConnectionFailed: connection refused: localhost:9200](https://github.com/EBWiki/EBWiki/issues/3328) 
