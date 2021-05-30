@@ -1,0 +1,20 @@
+# Summary
+This is a testing plan that contributors and maintainers can use to check for regressions during upgrades or major changes for all or part of the site.  Various sections below detail a set of high-level tasks that cover the most important functionality of the major features of the site.
+
+## Who Should Use This
+Maintainers will use this plan to test all of the major features of the site during upgrades and updates for Ruby, Rails, and Postgres.  They will also use the applicable sections of the plan to test any significant changes to the functionality described in the tasks below.  These tests by maintainers will occur on the staging environment.
+
+Contributors are welcome to use the applicable sections of the plan to test any changes made for a given issue.  In some cases, an issue will specify that the contributor should ensure that they can still perform the tasks in a given section(s) after making changes in order to close the issue.  Otherwise, contributors using this testing plan is encouraged but not required.  Any testing by contributors should be done on their local dev environment.
+
+## Who Makes Sure This is Up-to-Date
+Maintainers are in charge of making sure this plan stays up-to-date.  Since this is new, it may take some time for sections to be added to all major features of the site.
+
+Occasionally, an issue may specify that the contributor should add, update, and/or remove a task(s) based on the corresponding changes in order to close the issue.
+
+## Testing Plan
+
+### Admin
+* Given that you are logged into the site as an admin, you can navigate to the admin section using the header.
+
+### Login
+* Given that you are not logged into the site, you can navigate to the login page using the header, enter a set of credentials, and login to the site successfully
