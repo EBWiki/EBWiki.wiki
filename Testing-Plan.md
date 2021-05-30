@@ -18,3 +18,7 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 
 ### Login
 * Given that you are not logged into the site, you can navigate to the login page using the header, enter a set of credentials, and login to the site successfully
+
+### Search
+* Given that a state is selected from the "Filter By State" drop-down menu on the homepage, clicking the "SEARCH" button results in a list of cases filtered by the selected state.
+* Given that a name, city, or keyword is entered in the "Name, City or Keywords" text box, clicking the "SEARCH" button results in a list of cases filtered by the string that was entered.
