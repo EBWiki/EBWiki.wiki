@@ -13,6 +13,21 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 
 ## Testing Plan
 
+### Homepage
+* Given that you are **not** logged in, you can view the homepage and see:
+* * a gallery of the cases
+* * a list of the most recently updated cases
+* * the search bar
+* * links to login or sign up
+
+### Case Profile Page
+* Given that you are **not** logged in, you can view a page for a case and see:
+* * the title
+* * the associated profile picture
+* * the overview
+* * a button to follow the case
+* * a button to view the cases's followers
+
 ### Admin
 * Given that you are logged into the site as an admin, you can navigate to the admin section using the header.
 
