@@ -42,3 +42,4 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 
 ### Comments
 * Given that you are not logged into the site, you can try to add a new comment to a case, and are redirected to the login page.
+* Given that you are logged into the site, you can add a comment to a case.
