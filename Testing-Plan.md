@@ -43,3 +43,6 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 ### Comments
 * Given that you are not logged into the site, you can try to add a new comment to a case, and are redirected to the login page.
 * Given that you are logged into the site, you can add a comment to a case.
+
+### Adding New Cases
+* Given that you are logged into the site, clicking the "Add a New Case" button in the header will redirect you to the new case form page.
