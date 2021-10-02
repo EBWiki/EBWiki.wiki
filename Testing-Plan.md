@@ -27,6 +27,8 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 * * the overview
 * * a button to follow the case
 * * a button to view the cases's followers
+* * a list of any comments on the case
+* * a section to add comments to the case
 
 ### Admin
 * Given that you are logged into the site as an admin, you can navigate to the admin section using the header.
@@ -37,3 +39,6 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 ### Search
 * Given that a state is selected from the "Filter By State" drop-down menu on the homepage, clicking the "SEARCH" button results in a list of cases filtered by the selected state.
 * Given that a name, city, or keyword is entered in the "Name, City or Keywords" text box, clicking the "SEARCH" button results in a list of cases filtered by the string that was entered.
+
+### Comments
+* Given that you are not logged into the site, you can try to add a new comment to a case, and are redirected to the login page.
