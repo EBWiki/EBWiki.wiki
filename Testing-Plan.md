@@ -51,3 +51,6 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 ### Adding New Cases
 * Given that you are logged into the site, clicking the "Add a New Case" button in the header will redirect you to the new case form page.
 * The new case form contains fields for the title and date of death.
+
+### About Page
+* Given that you are on the homepage, selecting the "About" link in the header will redirect you to the About page.
