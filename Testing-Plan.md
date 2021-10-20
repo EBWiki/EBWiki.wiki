@@ -18,7 +18,7 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 * * a gallery of the cases
 * * a list of the most recently updated cases
 * * the search bar
-* * links to login or sign up
+* * links to the About page, to login and to sign up in the header
 
 ### Case Profile Page
 * Given that you are **not** logged in, you can view a page for a case and see:
@@ -26,15 +26,18 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 * * the associated profile picture
 * * the overview
 * * a button to follow the case
-* * a button to view the cases's followers
+* * a button to view the case's followers
+* * buttons to share the case on social media
 * * a list of any comments on the case
 * * a section to add comments to the case
 
 ### Admin
 * Given that you are logged into the site as an admin, you can navigate to the admin section using the header.
+* Given that you are logged into the site as an admin, you can go to https://ebwiki.org/admin to reach the admin section.
+* From within the admin section, you are able to select the Home link in the header and go to the homepage.
 
 ### Login
-* Given that you are not logged into the site, you can navigate to the login page using the header, enter a set of credentials, and login to the site successfully
+* Given that you are not logged into the site, you can navigate to the login page using the header, enter a set of credentials, and login to the site successfully.
 
 ### Search
 * Given that a state is selected from the "Filter By State" drop-down menu on the homepage, clicking the "SEARCH" button results in a list of cases filtered by the selected state.
@@ -43,6 +46,8 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 ### Comments
 * Given that you are not logged into the site, you can try to add a new comment to a case, and are redirected to the login page.
 * Given that you are logged into the site, you can add a comment to a case.
+* Regardless of your login status, you are unable to delete a comment on a case.
 
 ### Adding New Cases
 * Given that you are logged into the site, clicking the "Add a New Case" button in the header will redirect you to the new case form page.
+* The new case form contains fields for the title and date of death.
