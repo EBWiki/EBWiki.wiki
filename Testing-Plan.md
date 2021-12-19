@@ -31,6 +31,13 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 * * a list of any comments on the case
 * * a section to add comments to the case
 
+### Case History Page
+* Given that you are not logged into the site and are on a case profile page, you can click the button to view the case history page.
+* On a case history page, you can see:
+* * a list of changes that are tracked
+* * a list of changes that are not tracked
+* * a list of changes, each one containing the time of the change, the editor, and the description of their changes
+
 ### Admin
 * Given that you are logged into the site as an admin, you can navigate to the admin section using the header.
 * Given that you are logged into the site as an admin, you can go to https://ebwiki.org/admin to reach the admin section.
