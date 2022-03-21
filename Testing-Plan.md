@@ -36,9 +36,10 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 ### Case History Page
 * Given that you are not logged into the site and are on a case profile page, you can click the button to view the case history page.
 * On a case history page, you can see:
-* * a list of changes that are tracked
-* * a list of changes that are not tracked
-* * a list of changes, each one containing the time of the change, the editor, and the description of their changes
+  * a list of changes that are tracked
+  * a list of changes that are not tracked
+  * a list of changes, each one containing the time of the change, the editor, and the description of their changes
+* Clicking on the editor for one of the changes should navigate the site to the editor's profile page
 
 ### Admin
 * Given that you are logged into the site as an admin, you can navigate to the admin section using the header.
