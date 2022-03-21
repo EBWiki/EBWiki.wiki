@@ -15,22 +15,22 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 
 ### Homepage
 * Given that you are **not** logged in, you can view the homepage and see:
-* * a gallery of the cases
-* * a list of the most recently updated cases
-* * the search bar
-* * links to the About page, to login and to sign up in the header
-* * links to the EBWiki Twitter account and About page in the footer
+  * a gallery of the cases
+  * a list of the most recently updated cases
+  * the search bar
+  * links to the About page, to login and to sign up in the header
+  * links to the EBWiki Twitter account and About page in the footer
 
 ### Case Profile Page
 * Given that you are **not** logged in, you can view a page for a case and see:
-* * the title
-* * the associated profile picture
-* * the overview
-* * a button to follow the case
-* * a button to view the case's followers
-* * buttons to share the case on social media
-* * a list of any comments on the case
-* * a section to add comments to the case
+  * the title
+  * the associated profile picture
+  * the overview
+  * a button to follow the case
+  * a button to view the case's followers
+  * buttons to share the case on social media
+  * a list of any comments on the case
+  * a section to add comments to the case
   * a list of any links associated with the case
 
 ### Case History Page
