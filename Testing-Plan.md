@@ -31,6 +31,7 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 * * buttons to share the case on social media
 * * a list of any comments on the case
 * * a section to add comments to the case
+  * a list of any links associated with the case
 
 ### Case History Page
 * Given that you are not logged into the site and are on a case profile page, you can click the button to view the case history page.
