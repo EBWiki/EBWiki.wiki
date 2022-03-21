@@ -48,6 +48,7 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 
 ### Login
 * Given that you are not logged into the site, you can navigate to the login page using the header, enter a set of credentials, and login to the site successfully.
+* Upon successful login, you are redirected to your previous page, and see a notification at the top that your login was successful.
 
 ### Search
 * Given that a state is selected from the "Filter By State" drop-down menu on the homepage, clicking the "SEARCH" button results in a list of cases filtered by the selected state.
