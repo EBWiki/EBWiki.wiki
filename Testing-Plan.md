@@ -58,6 +58,7 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 * Given that you are not logged into the site, you can try to add a new comment to a case, and are redirected to the login page.
 * Given that you are logged into the site, you can add a comment to a case.
 * Regardless of your login status, you are unable to delete a comment on a case.
+* When looking at a comment on a case profile page, you can see when the comment was left, the comment's author, and the comment itself
 
 ### Adding New Cases
 * Given that you are logged into the site, clicking the "Add a New Case" button in the header will redirect you to the new case form page.
