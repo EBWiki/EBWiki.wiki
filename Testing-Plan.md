@@ -19,6 +19,7 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 * * a list of the most recently updated cases
 * * the search bar
 * * links to the About page, to login and to sign up in the header
+* * links to the EBWiki Twitter account and About page in the footer
 
 ### Case Profile Page
 * Given that you are **not** logged in, you can view a page for a case and see:
