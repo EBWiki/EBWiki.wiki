@@ -25,6 +25,7 @@ Occasionally, an issue may specify that the contributor should add, update, and/
 * Given that you are **not** logged in, you can view a page for a case and see:
   * the title
   * the associated profile picture
+  * the cause of death
   * the overview
   * a button to follow the case
   * a button to view the case's followers
@@ -32,6 +33,7 @@ Occasionally, an issue may specify that the contributor should add, update, and/
   * a list of any comments on the case
   * a section to add comments to the case
   * a list of any links associated with the case
+* Given that you **are** logged in, you can view a page for a case and see all of the items a non-authenticated user can see and a button to edit the case
 
 ### Case History Page
 * Given that you are not logged into the site and are on a case profile page, you can click the button to view the case history page.
